@@ -1,0 +1,8 @@
+Metric,Before Cleaning,After Cleaning
+Total Records,541909,536641
+Missing Customer IDs,135080,135037
+Missing Descriptions,1454,421
+Duplicate Records,5268,0
+Negative Quantities,10624,10587
+Negative Unit Prices,2,2
+Zero Unit Prices,2515,2510

@@ -1,0 +1,42 @@
+
+RETAILPULSE - DATA CLEANING REPORT
+
+1. Dataset Overview
+Original records: 541,909
+Cleaned records: 536,641
+Original columns: 8
+
+2. Cleaning Operations
+- Standardized column names to lowercase.
+- Removed exact duplicate records.
+- Recovered missing product descriptions using reliable StockCode mappings.
+- Converted columns to appropriate data types.
+- Investigated negative quantities and negative prices.
+- Investigated zero-price transactions.
+- Identified quantity and unit-price outliers using IQR.
+
+3. Missing Values
+Missing Customer IDs after cleaning: 135,037
+Missing Descriptions after cleaning: 421
+
+Missing Customer IDs were retained because customer information
+should not be fabricated.
+
+4. Outlier Detection
+Quantity outliers: 27,111
+Unit-price outliers: 37,827
+
+Outliers were retained and flagged because extreme values may
+represent legitimate bulk orders or expensive products.
+
+5. Sales Dataset
+Valid sales records: 524,878
+Total sales revenue: GBP 10,642,110.80
+
+The sales dataset contains records with positive quantities
+and positive unit prices.
+
+6. Final Decision
+The cleaned dataset preserves the original transaction context.
+The sales dataset is used separately for revenue analysis,
+exploratory data analysis and sales forecasting.
