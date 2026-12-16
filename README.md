@@ -141,6 +141,7 @@ RetailPulse demonstrates an end-to-end Data Science workflow, transforming raw r
 ---
 
 **Developed by:** Prajwal Phalke
+
 **Project:** RetailPulse  
 **Organization:** WeIntern Pvt Ltd  
 **Assignment:** Week 2 – Data Science Internship  
